@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "projects": {
     "yoto-audiobookshelf-bridge": {
       "stars": 17,
@@ -14,13 +14,13 @@
       "licenseDetected": "MIT"
     },
     "circuitpython-yoto": {
-      "stars": 4,
+      "stars": 5,
       "lastCommit": "2026-04-23",
       "archived": false,
       "licenseDetected": "MIT"
     },
     "custom-yoto-cards": {
-      "stars": 16,
+      "stars": 17,
       "lastCommit": "2026-10-05",
       "archived": false,
       "licenseDetected": "MIT"
@@ -31,7 +31,7 @@
       "archived": false
     },
     "louis": {
-      "stars": 64,
+      "stars": 65,
       "lastCommit": "2026-11-07",
       "archived": false,
       "licenseDetected": "MIT"
