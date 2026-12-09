@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "projects": {
     "yoto-audiobookshelf-bridge": {
       "stars": 17,
@@ -229,7 +229,7 @@
       "archived": false
     },
     "yoto-up": {
-      "stars": 25,
+      "stars": 26,
       "lastCommit": "2026-10-13",
       "archived": false,
       "licenseDetected": "MIT"
