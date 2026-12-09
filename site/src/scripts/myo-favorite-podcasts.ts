@@ -88,7 +88,7 @@ if (section) {
         { once: true },
       );
 
-      return { item, li, link, thumb, img, name };
+      return { item, li, link, thumb, img, initial: fallback, name };
     },
     applyMeta: (tile, meta) => {
       if (!meta) {

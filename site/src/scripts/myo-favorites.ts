@@ -76,12 +76,6 @@ if (section) {
         () => {
           img.hidden = true;
           thumb.classList.add('is-empty');
-          link.href = favouritesUrl;
-          link.removeAttribute('download');
-          link.setAttribute(
-            'aria-label',
-            `${openLabel} — ${name.textContent ?? item.title}`,
-          );
         },
         { once: true },
       );
