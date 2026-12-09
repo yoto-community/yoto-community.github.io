@@ -11,6 +11,14 @@ const categories = load.categories();
 const projects = load.projects();
 const tags = load.tags();
 const collections = load.collections();
+
+const loadErrors = load.errors();
+if (loadErrors.length > 0) {
+  for (const error of loadErrors) console.error(`  ${error}`);
+  console.error('\nBuild aborted: failed to load data files.');
+  process.exit(1);
+}
+
 const check = process.argv.includes('--check');
 
 const readme = renderReadme({ categories, projects, collections });

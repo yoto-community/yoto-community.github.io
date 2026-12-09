@@ -218,6 +218,9 @@ const readmeUnavailable = t(lang, 'project.readmeUnavailable');
 
   const BRANCHES = ['main', 'master'];
   const FILES = ['README.md', 'readme.md', 'Readme.md', 'README.MD', 'README'];
+  // One fetch per (repo, branch, file) for the life of the page: expanding the
+  // README preview must not refetch raw.githubusercontent.com on every open.
+  const readmeCache = new Map<string, string>();
 
   const escapeHtml = (text: string) =>
     String(text)
@@ -249,7 +252,7 @@ const readmeUnavailable = t(lang, 'project.readmeUnavailable');
         : `https://github.com/${owner}/${name}/blob/${branch}/${href.replace(/^\.?\//, '')}`;
       const titleAttr = title ? ` title="${escapeHtml(title)}"` : '';
       const external = /^https?:/i.test(url) ? ' target="_blank" rel="noopener noreferrer"' : '';
-      return `<a href="${escapeHtml(url)}"${titleAttr}${external}>${text}</a>`;
+      return `<a href="${escapeHtml(url)}"${titleAttr}${external}>${escapeHtml(text)}</a>`;
     };
     return renderer;
   }
@@ -290,17 +293,22 @@ const readmeUnavailable = t(lang, 'project.readmeUnavailable');
         try {
           let content = '';
           let branch = BRANCHES[0];
-          for (const candidate of BRANCHES) {
+          outer: for (const candidate of BRANCHES) {
             for (const file of FILES) {
               const url = `https://raw.githubusercontent.com/${owner}/${name}/refs/heads/${candidate}/${file}`;
-              const response = await fetch(url);
-              if (response.ok) {
-                content = await response.text();
+              const cached = readmeCache.get(url);
+              if (cached !== undefined) {
+                content = cached;
                 branch = candidate;
-                break;
+                break outer;
               }
+              const response = await fetch(url);
+              if (!response.ok) continue;
+              content = await response.text();
+              readmeCache.set(url, content);
+              branch = candidate;
+              break outer;
             }
-            if (content) break;
           }
           if (!content) {
             preview.innerHTML = '<p>' + escapeHtml(unavailableText) + '</p>';

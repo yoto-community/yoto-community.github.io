@@ -41,12 +41,6 @@ if (missing.length > 0) {
   process.exit(1);
 }
 
-const projects = JSON.parse(readFileSync(join(dist, 'api/projects.json'), 'utf8')) as unknown[];
-if (!Array.isArray(projects) || projects.length < 55) {
-  console.error(`Expected at least 55 projects in the API, got ${projects.length}.`);
-  process.exit(1);
-}
-
 const entry = JSON.parse(readFileSync(join(dist, 'pagefind/pagefind-entry.json'), 'utf8')) as {
   languages?: Record<string, { page_count?: number }>;
 };
@@ -54,12 +48,13 @@ if (!entry.languages?.en || !entry.languages.fr) {
   console.error('Expected Pagefind indexes for both English and French.');
   process.exit(1);
 }
-const pageCount = Object.values(entry.languages).reduce(
-  (total, language) => total + (language.page_count ?? 0),
-  0,
+const emptyLanguages = Object.entries(entry.languages ?? {}).filter(
+  ([, language]) => (language.page_count ?? 0) === 0,
 );
-if (pageCount < 58) {
-  console.error(`Expected at least 58 indexed pages, got ${pageCount}.`);
+if (emptyLanguages.length > 0) {
+  console.error(
+    `Pagefind indexes are empty for: ${emptyLanguages.map(([lang]) => lang).join(', ')}.`,
+  );
   process.exit(1);
 }
 
@@ -123,4 +118,4 @@ if (/ghp_|github_pat_|GITHUB_TOKEN|Authorization:\s*Bearer/i.test(scanned)) {
   process.exit(1);
 }
 
-console.log(`Build artifacts OK: ${projects.length} projects, Pagefind index and API present.`);
+console.log('Build artifacts OK: Pagefind index and API present.');

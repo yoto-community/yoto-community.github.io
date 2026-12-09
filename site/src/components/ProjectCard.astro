@@ -36,7 +36,7 @@ const authorGithubUrl = project.authorGithub ? `https://github.com/${project.aut
     <h2><a href={localePath(lang, `/p/${project.slug}/`)}>{project.name}</a></h2>
     <div class="author-link">
       {authorGithubUrl ? (
-        <a href={authorGithubUrl} rel="noopener" target="_blank">
+        <a href={authorGithubUrl} rel="noopener noreferrer" target="_blank">
           {project.author}
         </a>
       ) : (
