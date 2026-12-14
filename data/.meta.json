@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "projects": {
     "yoto-audiobookshelf-bridge": {
       "stars": 18,
@@ -9,7 +9,7 @@
     },
     "audio-yoto-shelf": {
       "stars": 15,
-      "lastCommit": "2026-12-13",
+      "lastCommit": "2026-12-14",
       "archived": false,
       "licenseDetected": "MIT"
     },
@@ -136,7 +136,7 @@
     },
     "yoto-media-manager": {
       "stars": 2,
-      "lastCommit": "2026-11-10",
+      "lastCommit": "2026-12-14",
       "archived": false,
       "licenseDetected": "GPL-3.0"
     },
@@ -165,7 +165,7 @@
     },
     "yoto-api": {
       "stars": 58,
-      "lastCommit": "2026-12-05",
+      "lastCommit": "2026-12-14",
       "archived": false,
       "licenseDetected": "Apache-2.0"
     },
@@ -196,7 +196,7 @@
       "archived": false
     },
     "yoto-library": {
-      "stars": 1,
+      "stars": 0,
       "lastCommit": "2026-11-16",
       "archived": false,
       "licenseDetected": "MIT"
