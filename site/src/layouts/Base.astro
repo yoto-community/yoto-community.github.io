@@ -27,6 +27,12 @@ const fullTitle =
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <script is:inline src="/scripts/shared-prefs.js" defer></script>
+    <!-- Cloudflare Web Analytics -->
+    <script
+      type="module"
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token": "d5361ac822854ccfa34ec9c68f3dfa95"}'></script>
+    <!-- End Cloudflare Web Analytics -->
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang="en" href={new URL(localePath('en', path), Astro.site).href} />
