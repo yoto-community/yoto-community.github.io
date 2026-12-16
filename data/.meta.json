@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-16",
   "projects": {
     "yoto-audiobookshelf-bridge": {
       "stars": 18,
@@ -8,7 +8,7 @@
       "licenseDetected": "MIT"
     },
     "audio-yoto-shelf": {
-      "stars": 15,
+      "stars": 16,
       "lastCommit": "2026-12-14",
       "archived": false,
       "licenseDetected": "MIT"
@@ -64,7 +64,7 @@
     },
     "toto-backup": {
       "stars": 24,
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-14",
       "archived": false,
       "licenseDetected": "MPL-2.0"
     },
@@ -109,7 +109,7 @@
     },
     "yoto-examples": {
       "stars": 24,
-      "lastCommit": "2026-11-12",
+      "lastCommit": "2026-12-15",
       "archived": false
     },
     "yoto-ha": {
@@ -158,7 +158,7 @@
       "licenseDetected": "MIT"
     },
     "yoto-v3-teardown": {
-      "stars": 6,
+      "stars": 7,
       "lastCommit": "2026-11-13",
       "archived": false,
       "licenseDetected": "MIT"
