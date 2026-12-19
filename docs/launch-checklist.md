@@ -10,7 +10,7 @@ links to this file instead of repeating them, so the two cannot drift.
 ## 1. First push and Pages
 
 The repository is named `yoto-community.github.io`, so it serves the organization root
-site: Pages publishes at `https://yoto-community.github.io/` with `base: '/'` (see
+site: Pages publishes at `https://www.yoto-community.fr.eu.org/` with `base: '/'` (see
 `site/astro.config.mjs`).
 
 - [ ] `pnpm verify` passes on `main` locally.
@@ -20,16 +20,16 @@ site: Pages publishes at `https://yoto-community.github.io/` with `base: '/'` (s
 - [ ] Wait for the `Deploy` workflow (push to `main`, plus a nightly 04:00 UTC run) and open
       the URL shown in the `github-pages` environment.
 - [ ] Verify the deployed routes:
-  - [ ] `https://yoto-community.github.io/`
-  - [ ] `https://yoto-community.github.io/projects/`
-  - [ ] `https://yoto-community.github.io/myo/`
-  - [ ] `https://yoto-community.github.io/api/` and `https://yoto-community.github.io/api/catalog.json`
-  - [ ] `https://yoto-community.github.io/changelog/` and `https://yoto-community.github.io/feed.xml`
-  - [ ] `https://yoto-community.github.io/fr/` and `https://yoto-community.github.io/fr/myo/`
-  - [ ] `https://yoto-community.github.io/sitemap-index.xml`
+  - [ ] `https://www.yoto-community.fr.eu.org/`
+  - [ ] `https://www.yoto-community.fr.eu.org/projects/`
+  - [ ] `https://www.yoto-community.fr.eu.org/myo/`
+  - [ ] `https://www.yoto-community.fr.eu.org/api/` and `https://www.yoto-community.fr.eu.org/api/catalog.json`
+  - [ ] `https://www.yoto-community.fr.eu.org/changelog/` and `https://www.yoto-community.fr.eu.org/feed.xml`
+  - [ ] `https://www.yoto-community.fr.eu.org/fr/` and `https://www.yoto-community.fr.eu.org/fr/myo/`
+  - [ ] `https://www.yoto-community.fr.eu.org/sitemap-index.xml`
 - [ ] Open a project deep link (`/p/<slug>/`) on a phone to confirm the static routes work
       without the dev server.
-- [ ] Add the site to **About → Website**: `https://yoto-community.github.io/`.
+- [ ] Add the site to **About → Website**: `https://www.yoto-community.fr.eu.org/`.
 
 ## 2. Repository metadata
 
@@ -41,7 +41,7 @@ metadata checks fail even though the README is valid.
 - [x] **About → Topics:** `awesome`, `awesome-list`, `yoto`, `yoto-api`, `yoto-myo`,
       `yoto-player`, `yotoplay`. awesome-lint requires `awesome` and `awesome-list`;
       `sindresorhus/awesome` requires the `awesome` topic; project-awesome mirrors that list.
-- [x] **About → Website:** `https://yoto-community.github.io/`.
+- [x] **About → Website:** `https://www.yoto-community.fr.eu.org/`.
 - [x] **MIT license** is detected by GitHub (shown in the repository sidebar).
 - [ ] **Organization profile → Customize pins:** pin the repository.
 
@@ -190,11 +190,11 @@ the announcements, so the links resolve.
 
 In each repository:
 
-- [ ] Header: add a **Community** link to `https://yoto-community.github.io/` next to the
+- [ ] Header: add a **Community** link to `https://www.yoto-community.fr.eu.org/` next to the
       existing menu items (`icons-catalogue` already has a "Communauté" menu). Match the
       existing item markup; if the header is translated, add the label to both locales.
 - [ ] Footer: add one line that points at the MYO guide:
-      `Part of the [Yoto Community](https://yoto-community.github.io/) — [build your first MYO card](https://yoto-community.github.io/myo/).`
+      `Part of the [Yoto Community](https://www.yoto-community.fr.eu.org/) — [build your first MYO card](https://www.yoto-community.fr.eu.org/myo/).`
       Translate the French footer.
 - [ ] Reuse the existing link styles and tokens. No CSS variable, design token, layout or
       dependency changes.
@@ -208,18 +208,18 @@ In each repository:
 - [ ] **r/YotoPlayer** — <https://www.reddit.com/r/YotoPlayer/>: a parent-oriented post, no API
       or repository jargon. Lead with the MYO guide, the icon catalogue and the podcast catalogue.
 - [ ] **French communities** — mention the French portal
-      (<https://yoto-community.github.io/fr/>) and that both catalogues are usable in French.
+      (<https://www.yoto-community.fr.eu.org/fr/>) and that both catalogues are usable in French.
 - [ ] Do not cross-post identical text: each audience gets its own framing.
 
 Badge for listed projects, offered when a maintainer asks. Do not add it to other repositories
 unprompted.
 
 ```markdown
-[![Awesome Yoto](https://img.shields.io/badge/Awesome-Yoto-006D41)](https://yoto-community.github.io/)
+[![Awesome Yoto](https://img.shields.io/badge/Awesome-Yoto-006D41)](https://www.yoto-community.fr.eu.org/)
 ```
 
 ```text
-<a href="https://yoto-community.github.io/"><img alt="Awesome Yoto" src="https://img.shields.io/badge/Awesome-Yoto-006D41"></a>
+<a href="https://www.yoto-community.fr.eu.org/"><img alt="Awesome Yoto" src="https://img.shields.io/badge/Awesome-Yoto-006D41"></a>
 ```
 
 The color `006D41` is the site accent (`--accent` in `site/src/styles/tokens.css`).
@@ -246,8 +246,8 @@ refresh the MYO guide in `site/src/pages/myo.astro` and `site/src/pages/fr/myo.a
 both catalogue links still resolve, then run `pnpm check:links && pnpm verify`.
 
 **Every release — verify the published site.** After the `Deploy` run, open
-`https://yoto-community.github.io/fr/` and
-`https://yoto-community.github.io/api/catalog.json` (plus `/api/index.html`) and confirm the
+`https://www.yoto-community.fr.eu.org/fr/` and
+`https://www.yoto-community.fr.eu.org/api/catalog.json` (plus `/api/index.html`) and confirm the
 Pages environment URL.
 
 Launch is complete when the site is live, the metadata is set, awesome-lint is blocking, the

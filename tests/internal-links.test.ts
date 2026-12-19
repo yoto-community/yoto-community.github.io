@@ -58,7 +58,7 @@ describe('checkInternalLinks', () => {
         '<a href="/missing/">bad</a>',
         '<a href="https://example.com/">external</a>',
         '<a href="/icons-catalogue/">sibling site</a>',
-        '<a href="https://yoto-community.github.io/existing/">same origin</a>',
+        '<a href="https://www.yoto-community.fr.eu.org/existing/">same origin</a>',
         '<a href="#top">anchor</a>',
         '<a href="mailto:test@example.com">mail</a>',
         '<script src="/app.js"></script>',
@@ -67,7 +67,7 @@ describe('checkInternalLinks', () => {
       'app.js': 'console.log(1);',
     });
 
-    const result = checkInternalLinks(dir, 'https://yoto-community.github.io');
+    const result = checkInternalLinks(dir, 'https://www.yoto-community.fr.eu.org');
 
     expect(result.checked).toBe(4);
     expect(result.issues).toEqual([{ source: 'index.html', target: '/missing/' }]);

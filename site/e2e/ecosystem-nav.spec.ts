@@ -10,13 +10,13 @@ test('the community bar links to the three sites in the same tab', async ({ page
   );
 
   const icons = nav.getByRole('link', { name: 'Icon catalogue' });
-  await expect(icons).toHaveAttribute('href', 'https://yoto-community.github.io/icons-catalogue/');
+  await expect(icons).toHaveAttribute('href', 'https://www.yoto-community.fr.eu.org/icons-catalogue/');
   await expect(icons).not.toHaveAttribute('target');
 
   const podcasts = nav.getByRole('link', { name: 'Podcast directory' });
   await expect(podcasts).toHaveAttribute(
     'href',
-    'https://yoto-community.github.io/podcast-catalogue/en/',
+    'https://www.yoto-community.fr.eu.org/podcast-catalogue/en/',
   );
   await expect(podcasts).not.toHaveAttribute('target');
 });
@@ -28,7 +28,7 @@ test('the French community bar links to the French sibling sites', async ({ page
   await expect(nav.getByRole('link', { name: 'Awesome Yoto' })).toHaveAttribute('href', '/fr/');
   await expect(nav.getByRole('link', { name: 'Annuaire de podcasts' })).toHaveAttribute(
     'href',
-    'https://yoto-community.github.io/podcast-catalogue/fr/',
+    'https://www.yoto-community.fr.eu.org/podcast-catalogue/fr/',
   );
 });
 

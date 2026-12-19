@@ -28,7 +28,7 @@ function iconMeta(id: string, overrides: Record<string, unknown> = {}): Record<s
 describe('favoriteIconMetaUrl', () => {
   it('encodes the icon id in the catalogue lookup path', () => {
     expect(favoriteIconMetaUrl('a/b c')).toBe(
-      'https://yoto-community.github.io/icons-catalogue/icons/a%2Fb%20c.json',
+      'https://www.yoto-community.fr.eu.org/icons-catalogue/icons/a%2Fb%20c.json',
     );
   });
 });

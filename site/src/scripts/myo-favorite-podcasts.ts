@@ -16,7 +16,7 @@ if (section) {
 
   const catalogueUrl =
     section.dataset.catalogueUrl ??
-    'https://yoto-community.github.io/podcast-catalogue/en/favorites/';
+    'https://www.yoto-community.fr.eu.org/podcast-catalogue/en/favorites/';
   const seeAllLabel = section.dataset.labelSeeAll ?? 'See all my favourite podcasts';
   const openLabel = section.dataset.labelOpen ?? 'View the podcast';
   const unavailableLabel =

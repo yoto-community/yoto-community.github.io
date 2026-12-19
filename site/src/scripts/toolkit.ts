@@ -79,9 +79,9 @@ function syncButtons(): void {
 function itemHref(item: ToolkitItem): string | null {
   if (item.type === 'project') return localePath(lang, `/p/${encodeURIComponent(item.id)}/`);
   if (item.type === 'icon') {
-    return 'https://yoto-community.github.io/icons-catalogue/favorites';
+    return 'https://www.yoto-community.fr.eu.org/icons-catalogue/favorites';
   }
-  return `https://yoto-community.github.io/podcast-catalogue/${
+  return `https://www.yoto-community.fr.eu.org/podcast-catalogue/${
     lang === 'fr' ? 'fr/favoris' : 'en/favorites'
   }/`;
 }

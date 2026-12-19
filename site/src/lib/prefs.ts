@@ -2,7 +2,7 @@
  * Shared same-origin preferences: theme and language.
  *
  * The portal, the icon catalogue and the podcast catalogue all live under
- * `yoto-community.github.io`, so they share one `localStorage`. This module is
+ * `www.yoto-community.fr.eu.org`, so they share one `localStorage`. This module is
  * the portal-side implementation of `yoto-community:prefs:v1`; the contract is
  * documented in `docs/shared-storage.md`.
  */

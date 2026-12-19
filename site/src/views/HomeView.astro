@@ -33,7 +33,7 @@ const catalogues = [
   },
 ] as const;
 
-const podcastFrUrl = 'https://yoto-community.github.io/podcast-catalogue/fr/';
+const podcastFrUrl = 'https://www.yoto-community.fr.eu.org/podcast-catalogue/fr/';
 
 function tileHref(item: (typeof catalogues)[number]): string {
   if (item.href === '/podcast-catalogue/' && lang === 'fr') return podcastFrUrl;

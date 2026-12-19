@@ -6,7 +6,7 @@
 
 ## Context
 
-The Yoto Community ecosystem spans three sites on the same origin (`yoto-community.github.io`):
+The Yoto Community ecosystem spans three sites on the same origin (`www.yoto-community.fr.eu.org`):
 1. **Portal** (`/`) — curated project directory, chooser, MYO guide
 2. **Icon Catalogue** (`/icons-catalogue/`) — 27,000+ searchable 16×16 icons
 3. **Podcast Catalogue** (`/podcast-catalogue/`) — 198+ child-safe podcast feeds

@@ -7,7 +7,7 @@
 ## Context
 
 The Yoto Community ecosystem spans three sites on the same origin
-(`yoto-community.github.io`):
+(`www.yoto-community.fr.eu.org`):
 
 1. **Portal** (`/`) — curated project directory, chooser, MYO guide
 2. **Icon catalogue** (`/icons-catalogue/`) — 27,000+ searchable 16×16 icons
@@ -75,7 +75,7 @@ The bar stays one row at every width:
 ### Implementation status
 
 All three sites implement the single-row header: the portal
-(`yoto-community.github.io`), the icon catalogue and the podcast directory.
+(`www.yoto-community.fr.eu.org`), the icon catalogue and the podcast directory.
 
 ## Consequences
 

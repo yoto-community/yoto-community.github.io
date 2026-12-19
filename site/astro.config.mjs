@@ -2,7 +2,7 @@ import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://yoto-community.github.io',
+  site: 'https://www.yoto-community.fr.eu.org',
   base: '/',
   outDir: './dist',
   build: { format: 'directory' },

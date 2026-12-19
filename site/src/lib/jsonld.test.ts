@@ -20,12 +20,12 @@ const project = {
 
 describe('projectJsonLd', () => {
   it('describes a free SoftwareApplication', () => {
-    const jsonLd = projectJsonLd(project, 'https://yoto-community.github.io/p/louis/');
+    const jsonLd = projectJsonLd(project, 'https://www.yoto-community.fr.eu.org/p/louis/');
     expect(jsonLd).toMatchObject({
       '@context': 'https://schema.org',
       '@type': 'SoftwareApplication',
       name: 'Louis',
-      url: 'https://yoto-community.github.io/p/louis/',
+      url: 'https://www.yoto-community.fr.eu.org/p/louis/',
       applicationCategory: 'MultimediaApplication',
       operatingSystem: 'web',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -42,14 +42,14 @@ describe('projectJsonLd', () => {
 
   it('uses the given description verbatim', () => {
     expect(
-      projectJsonLd(project, 'https://yoto-community.github.io/fr/p/louis/', 'Une carte YouTube.'),
+      projectJsonLd(project, 'https://www.yoto-community.fr.eu.org/fr/p/louis/', 'Une carte YouTube.'),
     ).toMatchObject({ description: 'Une carte YouTube.' });
   });
 });
 
 describe('listJsonLd', () => {
   it('numbers the items from one', () => {
-    const jsonLd = listJsonLd([project], 'https://yoto-community.github.io/projects/') as {
+    const jsonLd = listJsonLd([project], 'https://www.yoto-community.fr.eu.org/projects/') as {
       '@context': string;
       '@type': string;
       url: string;
@@ -58,7 +58,7 @@ describe('listJsonLd', () => {
     };
     expect(jsonLd['@context']).toBe('https://schema.org');
     expect(jsonLd['@type']).toBe('ItemList');
-    expect(jsonLd.url).toBe('https://yoto-community.github.io/projects/');
+    expect(jsonLd.url).toBe('https://www.yoto-community.fr.eu.org/projects/');
     expect(jsonLd.numberOfItems).toBe(1);
     expect(jsonLd.itemListElement.map((item) => item.position)).toEqual([1]);
   });
@@ -66,7 +66,7 @@ describe('listJsonLd', () => {
   it('increments positions across items', () => {
     const jsonLd = listJsonLd(
       [project, { ...project, slug: 'other', name: 'Other' }],
-      'https://yoto-community.github.io/projects/',
+      'https://www.yoto-community.fr.eu.org/projects/',
     ) as { numberOfItems: number; itemListElement: Array<{ position: number }> };
     expect(jsonLd.numberOfItems).toBe(2);
     expect(jsonLd.itemListElement.map((item) => item.position)).toEqual([1, 2]);
@@ -87,7 +87,7 @@ describe('jsonLdScript', () => {
   });
 
   it('produces JSON that round-trips unchanged', () => {
-    const data = projectJsonLd(project, 'https://yoto-community.github.io/p/louis/');
+    const data = projectJsonLd(project, 'https://www.yoto-community.fr.eu.org/p/louis/');
     expect(JSON.parse(jsonLdScript(data))).toEqual(data);
   });
 });

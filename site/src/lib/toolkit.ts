@@ -2,7 +2,7 @@
  * Shared same-origin toolkit contract.
  *
  * The portal and the catalogue sub-sites all live under
- * `yoto-community.github.io`, so they share one `localStorage`. This module is
+ * `www.yoto-community.fr.eu.org`, so they share one `localStorage`. This module is
  * the portal-side implementation of the versioned contract documented in
  * `docs/shared-storage.md`.
  *

@@ -5,8 +5,8 @@ const MANIFEST_PATTERN =
   /^https:\/\/yoto-community\.github\.io\/podcast-catalogue\/api\/catalog\.json$/;
 const LANGUAGE_PATTERN =
   /^https:\/\/yoto-community\.github\.io\/podcast-catalogue\/api\/catalog\/[a-z-]+\.json$/;
-const FAVOURITES_URL = 'https://yoto-community.github.io/podcast-catalogue/en/favorites/';
-const ENTRY_BASE = 'https://yoto-community.github.io/podcast-catalogue/en/age-2-5/';
+const FAVOURITES_URL = 'https://www.yoto-community.fr.eu.org/podcast-catalogue/en/favorites/';
+const ENTRY_BASE = 'https://www.yoto-community.fr.eu.org/podcast-catalogue/en/age-2-5/';
 
 function podcastItem(index: number) {
   return {

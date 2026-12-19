@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://yoto-community.github.io/schema/project.schema.json",
+  "$id": "https://www.yoto-community.fr.eu.org/schema/project.schema.json",
   "type": "object",
   "additionalProperties": false,
   "required": [

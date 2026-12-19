@@ -2,7 +2,7 @@ import { join } from 'node:path';
 import { checkInternalLinks } from './lib/internal-links';
 
 const dist = join(process.cwd(), 'site/dist');
-const siteOrigin = 'https://yoto-community.github.io';
+const siteOrigin = 'https://www.yoto-community.fr.eu.org';
 const { checked, issues } = checkInternalLinks(dist, siteOrigin);
 
 if (issues.length > 0) {

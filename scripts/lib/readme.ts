@@ -50,7 +50,7 @@ export function renderReadme({ categories, projects }: ReadmeContext): string {
 
 > A curated list of apps, tools and resources for the Yoto Player.
 
-[Open the portal](https://yoto-community.github.io/).
+[Open the portal](https://www.yoto-community.fr.eu.org/).
 
 ## Contents
 
@@ -58,15 +58,15 @@ ${contents}
 
 ## Start here
 
-- [Build your first MYO card](https://yoto-community.github.io/myo/) - The six-step guide from audio to printed label.
-- [Browse all projects](https://yoto-community.github.io/projects/) - Filter by category, status, platform and language.
-- [Read the API documentation](https://yoto-community.github.io/api/) - The static JSON behind the portal.
+- [Build your first MYO card](https://www.yoto-community.fr.eu.org/myo/) - The six-step guide from audio to printed label.
+- [Browse all projects](https://www.yoto-community.fr.eu.org/projects/) - Filter by category, status, platform and language.
+- [Read the API documentation](https://www.yoto-community.fr.eu.org/api/) - The static JSON behind the portal.
 
 ${body}
 
 ## French resources
 
-The interface and descriptions are available in French on the [French portal](https://yoto-community.github.io/fr/). The podcast catalogue also has a [French section](https://yoto-community.github.io/podcast-catalogue/fr/).
+The interface and descriptions are available in French on the [French portal](https://www.yoto-community.fr.eu.org/fr/). The podcast catalogue also has a [French section](https://www.yoto-community.fr.eu.org/podcast-catalogue/fr/).
 
 ## Contributing
 

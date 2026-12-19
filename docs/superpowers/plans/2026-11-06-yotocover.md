@@ -4413,7 +4413,7 @@ In `site/e2e/a11y.spec.ts`, add:
 `README.md` is generated, so add the line to `scripts/lib/readme.ts` in the “Start here” block, after the MYO guide line:
 
 ```ts
-- [Print card covers with YotoCover](https://yoto-community.github.io/myo/covers/) - Lay out ten covers on a label sheet, print at true size, and save \`.yotolabels\` files compatible with the Windows app.
+- [Print card covers with YotoCover](https://www.yoto-community.fr.eu.org/myo/covers/) - Lay out ten covers on a label sheet, print at true size, and save \`.yotolabels\` files compatible with the Windows app.
 ```
 
 Then regenerate it:

@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
 const TOOLKIT_KEY = 'yoto-community:toolkit:v1';
-const FAVOURITES_URL = 'https://yoto-community.github.io/icons-catalogue/favorites';
+const FAVOURITES_URL = 'https://www.yoto-community.fr.eu.org/icons-catalogue/favorites';
 const META_PATTERN = /https:\/\/yoto-community\.github\.io\/icons-catalogue\/icons\/.+\.json/;
 
 function iconItem(index: number) {

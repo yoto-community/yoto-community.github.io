@@ -15,9 +15,9 @@ import {
 import type { ToolkitItem } from './toolkit';
 
 const DATE = '2026-11-06';
-const MANIFEST_URL = 'https://yoto-community.github.io/podcast-catalogue/api/catalog.json';
-const FR_URL = 'https://yoto-community.github.io/podcast-catalogue/api/catalog/fr.json';
-const EN_URL = 'https://yoto-community.github.io/podcast-catalogue/api/catalog/en.json';
+const MANIFEST_URL = 'https://www.yoto-community.fr.eu.org/podcast-catalogue/api/catalog.json';
+const FR_URL = 'https://www.yoto-community.fr.eu.org/podcast-catalogue/api/catalog/fr.json';
+const EN_URL = 'https://www.yoto-community.fr.eu.org/podcast-catalogue/api/catalog/en.json';
 
 function item(type: ToolkitItem['type'], id: string, title = id): ToolkitItem {
   return { type, id, title, addedAt: DATE };
@@ -66,10 +66,10 @@ describe('recentFavoritePodcasts', () => {
 describe('catalogue URLs', () => {
   it('builds the localized favourites page', () => {
     expect(favoritePodcastsUrl('fr')).toBe(
-      'https://yoto-community.github.io/podcast-catalogue/fr/favoris/',
+      'https://www.yoto-community.fr.eu.org/podcast-catalogue/fr/favoris/',
     );
     expect(favoritePodcastsUrl('en')).toBe(
-      'https://yoto-community.github.io/podcast-catalogue/en/favorites/',
+      'https://www.yoto-community.fr.eu.org/podcast-catalogue/en/favorites/',
     );
   });
 
@@ -80,7 +80,7 @@ describe('catalogue URLs', () => {
 
   it('encodes every path segment of an entry URL', () => {
     expect(podcastEntryUrl('en', 'age-2-5', 'a/b c')).toBe(
-      'https://yoto-community.github.io/podcast-catalogue/en/age-2-5/a%2Fb%20c/',
+      'https://www.yoto-community.fr.eu.org/podcast-catalogue/en/age-2-5/a%2Fb%20c/',
     );
   });
 });
@@ -91,7 +91,7 @@ describe('parseFavoritePodcastMeta', () => {
       slug: 'une-histoire',
       title: 'Podcast une-histoire',
       image: 'https://cdn.example/une-histoire.jpg',
-      url: 'https://yoto-community.github.io/podcast-catalogue/en/age-2-5/une-histoire/',
+      url: 'https://www.yoto-community.fr.eu.org/podcast-catalogue/en/age-2-5/une-histoire/',
     });
   });
 
@@ -130,7 +130,7 @@ describe('parseFavoritePodcastMeta', () => {
       'en',
       { groupSlug: 'age-2-5' },
     );
-    expect(meta?.url).toBe('https://yoto-community.github.io/podcast-catalogue/en/age-2-5/a/');
+    expect(meta?.url).toBe('https://www.yoto-community.fr.eu.org/podcast-catalogue/en/age-2-5/a/');
   });
 
   it('prefers a localized group slug from the shard', () => {
@@ -139,7 +139,7 @@ describe('parseFavoritePodcastMeta', () => {
       'en',
       { groupSlug: 'age-2-5', groupTranslations: { en: { slug: 'toddlers' } } },
     );
-    expect(meta?.url).toBe('https://yoto-community.github.io/podcast-catalogue/en/toddlers/a/');
+    expect(meta?.url).toBe('https://www.yoto-community.fr.eu.org/podcast-catalogue/en/toddlers/a/');
   });
 });
 
@@ -158,13 +158,13 @@ describe('parseFavoritePodcastCatalog', () => {
         slug: 'a',
         title: 'Podcast a',
         image: 'https://cdn.example/a.jpg',
-        url: 'https://yoto-community.github.io/podcast-catalogue/fr/age-2-5/a/',
+        url: 'https://www.yoto-community.fr.eu.org/podcast-catalogue/fr/age-2-5/a/',
       },
       {
         slug: 'b',
         title: 'Podcast b',
         image: 'https://cdn.example/b.jpg',
-        url: 'https://yoto-community.github.io/podcast-catalogue/fr/age-5-7/b/',
+        url: 'https://www.yoto-community.fr.eu.org/podcast-catalogue/fr/age-5-7/b/',
       },
     ]);
   });

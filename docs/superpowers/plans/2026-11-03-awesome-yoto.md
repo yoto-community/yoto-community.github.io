@@ -382,7 +382,7 @@ Expected: FAIL — `Cannot find module '../scripts/lib/schema'`.
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://yoto-community.github.io/schema/project.schema.json",
+  "$id": "https://www.yoto-community.fr.eu.org/schema/project.schema.json",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -1251,7 +1251,7 @@ added: 2026-11-03
 
 ```yaml
 name: Yoto Podcast Catalogue
-url: https://yoto-community.github.io/podcast-catalogue/
+url: https://www.yoto-community.fr.eu.org/podcast-catalogue/
 description: Curated child-safe podcast feeds by language and age, ready for MYO cards.
 descriptionFr: Flux de podcasts pour enfants validés, classés par langue et par âge, prêts pour les cartes MYO.
 category: audio
@@ -1296,7 +1296,7 @@ character English description written from the project README:
 | `yoto-cli`          | yoto-cli             | https://github.com/TheBestMoshe/yoto-cli          | develop  | `cli, api`          |
 | `yoto-api`          | yoto_api             | https://github.com/cdnninja/yoto_api              | develop  | `api, mcp`          |
 | `yoto-mcp`          | yoto-mcp             | https://github.com/tmcinerney/yoto-mcp            | develop  | `mcp, api`          |
-| `icons-catalogue`   | Yoto Icons Catalogue | https://yoto-community.github.io/icons-catalogue/ | icons    | `pixel-art, french` |
+| `icons-catalogue`   | Yoto Icons Catalogue | https://www.yoto-community.fr.eu.org/icons-catalogue/ | icons    | `pixel-art, french` |
 | `yotopixels`        | YotoPixels           | https://yotopixels.com/                           | icons    | `pixel-art, web`    |
 | `yoto-smart-stream` | yoto-smart-stream    | https://github.com/earchibald/yoto-smart-stream   | audio    | `api, self-hosted`  |
 | `yotolike`          | yotolike             | https://github.com/JpTiger/yotolike               | hardware | `hardware, nfc`     |
@@ -1837,7 +1837,7 @@ describe('renderReadme', () => {
 
 > A curated list of apps, tools and resources for the Yoto Player.
 
-[Portal](https://yoto-community.github.io/) · [MYO guide](https://yoto-community.github.io/myo/) · [Contributing](CONTRIBUTING.md)
+[Portal](https://www.yoto-community.fr.eu.org/) · [MYO guide](https://www.yoto-community.fr.eu.org/myo/) · [Contributing](CONTRIBUTING.md)
 
 ## Contents
 
@@ -1850,11 +1850,11 @@ describe('renderReadme', () => {
 
 ## Start here
 
-- [Build your first MYO card](https://yoto-community.github.io/myo/) - The five-step guide from audio to printed label.
-- [Browse the icon catalogue](https://yoto-community.github.io/icons-catalogue/) - Thousands of 16x16 icons for your cards.
-- [Browse the podcast catalogue](https://yoto-community.github.io/podcast-catalogue/) - Child-safe feeds sorted by age and language.
-- [Browse all projects](https://yoto-community.github.io/projects/) - Filter by category, status, platform and language.
-- [Read the API documentation](https://yoto-community.github.io/api/) - The static JSON behind the portal.
+- [Build your first MYO card](https://www.yoto-community.fr.eu.org/myo/) - The five-step guide from audio to printed label.
+- [Browse the icon catalogue](https://www.yoto-community.fr.eu.org/icons-catalogue/) - Thousands of 16x16 icons for your cards.
+- [Browse the podcast catalogue](https://www.yoto-community.fr.eu.org/podcast-catalogue/) - Child-safe feeds sorted by age and language.
+- [Browse all projects](https://www.yoto-community.fr.eu.org/projects/) - Filter by category, status, platform and language.
+- [Read the API documentation](https://www.yoto-community.fr.eu.org/api/) - The static JSON behind the portal.
 
 ## Official
 
@@ -1866,7 +1866,7 @@ describe('renderReadme', () => {
 
 ## French resources
 
-The interface and descriptions are available in French on the [French portal](https://yoto-community.github.io/fr/). The podcast catalogue also has a [French section](https://yoto-community.github.io/podcast-catalogue/fr/).
+The interface and descriptions are available in French on the [French portal](https://www.yoto-community.fr.eu.org/fr/). The podcast catalogue also has a [French section](https://www.yoto-community.fr.eu.org/podcast-catalogue/fr/).
 
 ## Contributing
 
@@ -1956,7 +1956,7 @@ export function renderReadme({ categories, projects }: ReadmeContext): string {
 
 > A curated list of apps, tools and resources for the Yoto Player.
 
-[Portal](https://yoto-community.github.io/) · [MYO guide](https://yoto-community.github.io/myo/) · [Contributing](CONTRIBUTING.md)
+[Portal](https://www.yoto-community.fr.eu.org/) · [MYO guide](https://www.yoto-community.fr.eu.org/myo/) · [Contributing](CONTRIBUTING.md)
 
 ## Contents
 
@@ -1964,17 +1964,17 @@ ${contents}
 
 ## Start here
 
-- [Build your first MYO card](https://yoto-community.github.io/myo/) - The five-step guide from audio to printed label.
-- [Browse the icon catalogue](https://yoto-community.github.io/icons-catalogue/) - Thousands of 16x16 icons for your cards.
-- [Browse the podcast catalogue](https://yoto-community.github.io/podcast-catalogue/) - Child-safe feeds sorted by age and language.
-- [Browse all projects](https://yoto-community.github.io/projects/) - Filter by category, status, platform and language.
-- [Read the API documentation](https://yoto-community.github.io/api/) - The static JSON behind the portal.
+- [Build your first MYO card](https://www.yoto-community.fr.eu.org/myo/) - The five-step guide from audio to printed label.
+- [Browse the icon catalogue](https://www.yoto-community.fr.eu.org/icons-catalogue/) - Thousands of 16x16 icons for your cards.
+- [Browse the podcast catalogue](https://www.yoto-community.fr.eu.org/podcast-catalogue/) - Child-safe feeds sorted by age and language.
+- [Browse all projects](https://www.yoto-community.fr.eu.org/projects/) - Filter by category, status, platform and language.
+- [Read the API documentation](https://www.yoto-community.fr.eu.org/api/) - The static JSON behind the portal.
 
 ${body}
 
 ## French resources
 
-The interface and descriptions are available in French on the [French portal](https://yoto-community.github.io/fr/). The podcast catalogue also has a [French section](https://yoto-community.github.io/podcast-catalogue/fr/).
+The interface and descriptions are available in French on the [French portal](https://www.yoto-community.fr.eu.org/fr/). The podcast catalogue also has a [French section](https://www.yoto-community.fr.eu.org/podcast-catalogue/fr/).
 
 ## Contributing
 
@@ -2209,7 +2209,7 @@ import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://yoto-community.github.io',
+  site: 'https://www.yoto-community.fr.eu.org',
   base: '/',
   outDir: './dist',
   build: { format: 'directory' },
@@ -4530,10 +4530,10 @@ const project = {
 
 describe('projectJsonLd', () => {
   it('describes a free SoftwareApplication', () => {
-    expect(projectJsonLd(project, 'https://yoto-community.github.io/p/louis/')).toMatchObject({
+    expect(projectJsonLd(project, 'https://www.yoto-community.fr.eu.org/p/louis/')).toMatchObject({
       '@type': 'SoftwareApplication',
       name: 'Louis',
-      url: 'https://yoto-community.github.io/p/louis/',
+      url: 'https://www.yoto-community.fr.eu.org/p/louis/',
       applicationCategory: 'MultimediaApplication',
       operatingSystem: 'web',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -4543,7 +4543,7 @@ describe('projectJsonLd', () => {
 
 describe('listJsonLd', () => {
   it('numbers the items from one', () => {
-    const jsonLd = listJsonLd([project], 'https://yoto-community.github.io/projects/') as {
+    const jsonLd = listJsonLd([project], 'https://www.yoto-community.fr.eu.org/projects/') as {
       itemListElement: Array<{ position: number }>;
     };
     expect(jsonLd.itemListElement[0]?.position).toBe(1);
@@ -4563,7 +4563,7 @@ Expected: FAIL — module not found.
 ```ts
 import { localePath, type Lang } from './routes';
 
-export const SITE_URL = 'https://yoto-community.github.io';
+export const SITE_URL = 'https://www.yoto-community.fr.eu.org';
 
 export function absoluteUrl(lang: Lang, path: string): string {
   return new URL(localePath(lang, path), SITE_URL).href;
@@ -4629,7 +4629,7 @@ In `ProjectView.astro`, after the `<h1>`:
 User-agent: *
 Allow: /
 
-Sitemap: https://yoto-community.github.io/sitemap-index.xml
+Sitemap: https://www.yoto-community.fr.eu.org/sitemap-index.xml
 ```
 
 `site/public/favicon.svg`:
@@ -4855,7 +4855,7 @@ git commit -m "test: add accessibility audit and JavaScript budget"
 **Interfaces:**
 
 - Consumes: `pnpm verify`, `pnpm --filter site test:e2e`, `awesome-lint`
-- Produces: a deployed site at `https://yoto-community.github.io/`
+- Produces: a deployed site at `https://www.yoto-community.fr.eu.org/`
 
 - [ ] **Step 1: Write the CI workflow**
 
@@ -5012,11 +5012,11 @@ the PR and let CI run. The first successful `Deploy` run publishes the site.
 
 - [ ] **Step 5: Verify the deployment**
 
-Run: `curl -sI https://yoto-community.github.io/ | head -1`
+Run: `curl -sI https://www.yoto-community.fr.eu.org/ | head -1`
 Expected: `HTTP/2 200`.
 
-Then check `https://yoto-community.github.io/api/projects.json` returns the
-project array and `https://yoto-community.github.io/fr/` renders French.
+Then check `https://www.yoto-community.fr.eu.org/api/projects.json` returns the
+project array and `https://www.yoto-community.fr.eu.org/fr/` renders French.
 
 ---
 
@@ -5615,7 +5615,7 @@ external contributions.
 - [ ] **Step 3: Cross-link the existing catalogues**
 
 In `icons-catalogue` and `podcast-catalogue`, add a “Community” header link to
-`https://yoto-community.github.io/` and a footer line to `/myo/`. Two small PRs in
+`https://www.yoto-community.fr.eu.org/` and a footer line to `/myo/`. Two small PRs in
 their own repositories. Do not change their design tokens.
 
 - [ ] **Step 4: Announce**
@@ -5624,7 +5624,7 @@ their own repositories. Do not change their design tokens.
 - `r/YotoPlayer` — a parent-oriented post, not a developer one.
 - French communities — mention the FR portal and the two existing catalogues.
 - Add the badge below to the README of listed projects when asked:
-  `[![Awesome Yoto](https://img.shields.io/badge/Awesome-Yoto-006D41)](https://yoto-community.github.io/)`
+  `[![Awesome Yoto](https://img.shields.io/badge/Awesome-Yoto-006D41)](https://www.yoto-community.fr.eu.org/)`
 
 - [ ] **Step 5: Set the maintenance cadence**
 
@@ -5632,7 +5632,7 @@ their own repositories. Do not change their design tokens.
 - Monthly: review `stale` suggestions from `pnpm enrich`, promote or deprecate.
 - Quarterly: prune zero-value entries, refresh the MYO guide, check that the
   `icons-catalogue` and `podcast-catalogue` links still resolve.
-- Every release: verify `https://yoto-community.github.io/fr/` and the API.
+- Every release: verify `https://www.yoto-community.fr.eu.org/fr/` and the API.
 
 - [ ] **Step 6: Commit**
 

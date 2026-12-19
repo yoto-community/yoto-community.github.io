@@ -47,7 +47,7 @@ We do track aggregate SEO health through Search Console because:
 
 ### Search Console Setup
 
-- Property: `https://yoto-community.github.io/` (primary) and `https://yoto-community.github.io/fr/` (alternate)
+- Property: `https://www.yoto-community.fr.eu.org/` (primary) and `https://www.yoto-community.fr.eu.org/fr/` (alternate)
 - Verified via GitHub repo ownership
 - Only read-access; no data is written back
 - Data retention: 16 months (Google's default), after which it ages out

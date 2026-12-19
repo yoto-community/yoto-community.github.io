@@ -5,13 +5,13 @@
  * The toolkit stores only `id` + `title` for podcasts. The podcast catalogue
  * publishes its full catalogue per language under `/api/catalog/`, so the MYO
  * guide can resolve a handful of covers without knowing the catalogue's build
- * internals. Both sites live under `yoto-community.github.io`.
+ * internals. Both sites live under `www.yoto-community.fr.eu.org`.
  */
 import type { Lang } from './routes';
 import type { ToolkitItem } from './toolkit';
 
 export const FAVORITE_PODCAST_LIMIT = 12;
-export const PODCAST_CATALOGUE_BASE = 'https://yoto-community.github.io/podcast-catalogue';
+export const PODCAST_CATALOGUE_BASE = 'https://www.yoto-community.fr.eu.org/podcast-catalogue';
 
 /** One podcast entry, as published by the catalogue API. */
 export interface FavoritePodcastMeta {

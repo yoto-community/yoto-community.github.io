@@ -2,7 +2,7 @@
 
 - **Statut** : proposition à valider
 - **Date** : 2026-11-06
-- **Périmètre** : `https://yoto-community.github.io/` (portail horizontal), avec les
+- **Périmètre** : `https://www.yoto-community.fr.eu.org/` (portail horizontal), avec les
   catalogues `icons-catalogue` et `podcast-catalogue` comme dépendances.
 - **Contrainte non négociable** : 100 % statique, GitHub Pages, aucun backend, aucun
   compte, aucune analytics tierce.
@@ -37,7 +37,7 @@ Les vraies faiblesses ne sont pas techniques. Elles sont produit :
    portail. Les 27 271 icônes et les 198 podcasts sont à un autre sous-chemin, sans
    recherche unifiée. `playlist-catalogue` n'est même pas encore déployé.
 4. **La même origine est sous-exploitée.** `/icons-catalogue/` et
-   `/podcast-catalogue/` partagent l'origine `yoto-community.github.io`, donc le même
+   `/podcast-catalogue/` partagent l'origine `www.yoto-community.fr.eu.org`, donc le même
    `localStorage`. Or chaque site a ses propres clés (`yoto-icons-favorites`,
    `yoto-favorites`, `yoto-icons-theme`, `locale`) : rien n'est partagé, et la clé
    `locale` est même assez générique pour entrer en collision. Les favoris, une
@@ -440,9 +440,9 @@ pré-remplie avec le slug et le nom du projet.
 **Données**
 
 - Script `scripts/sync-ecosystem.ts` qui lit :
-  - `https://yoto-community.github.io/icons-catalogue/summary.json`
+  - `https://www.yoto-community.fr.eu.org/icons-catalogue/summary.json`
     (`total`, `updatedAt`),
-  - `https://yoto-community.github.io/podcast-catalogue/dist/index.json`
+  - `https://www.yoto-community.fr.eu.org/podcast-catalogue/dist/index.json`
     (`counts.total`, `counts.byLanguage`, `updatedAt`),
   - plus tard `playlist-catalogue` **quand il sera déployé** (aujourd'hui 404).
 - Écrit `data/ecosystem.json`, versionné, avec les valeurs précédentes conservées en
@@ -669,9 +669,9 @@ les sous-sites n'aient pas à se contredire plus tard.
 
 - Garder Pagefind pour le portail. Ajouter sous les résultats un bloc « Chercher dans
   les catalogues » avec 2–3 liens construits à partir de la requête :
-  - `https://yoto-community.github.io/icons-catalogue/?q=<query>`
-  - `https://yoto-community.github.io/podcast-catalogue/?q=<query>`
-  - `https://yoto-community.github.io/podcast-catalogue/fr/?q=<query>` si `lang=fr`
+  - `https://www.yoto-community.fr.eu.org/icons-catalogue/?q=<query>`
+  - `https://www.yoto-community.fr.eu.org/podcast-catalogue/?q=<query>`
+  - `https://www.yoto-community.fr.eu.org/podcast-catalogue/fr/?q=<query>` si `lang=fr`
   - `playlist-catalogue` quand il sera déployé.
 - Écouter l'input Pagefind (`#search input`) pour mettre à jour les `href` en direct.
 - Ne **pas** fusionner les index Pagefind : `mergeIndex` exigerait un ordre de build

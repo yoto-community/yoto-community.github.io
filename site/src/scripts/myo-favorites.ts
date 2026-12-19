@@ -13,7 +13,7 @@ if (section) {
   const status = section.querySelector<HTMLElement>('[data-myo-favorites-status]');
 
   const favouritesUrl =
-    section.dataset.favouritesUrl ?? 'https://yoto-community.github.io/icons-catalogue/favorites';
+    section.dataset.favouritesUrl ?? 'https://www.yoto-community.fr.eu.org/icons-catalogue/favorites';
   const seeAllLabel = section.dataset.labelSeeAll ?? 'See all my favourites';
   const downloadLabel = section.dataset.labelDownload ?? 'Download';
   const openLabel = section.dataset.labelOpen ?? 'View in the catalogue';

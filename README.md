@@ -2,7 +2,7 @@
 
 > A curated list of apps, tools and resources for the Yoto Player.
 
-[Open the portal](https://yoto-community.github.io/).
+[Open the portal](https://www.yoto-community.fr.eu.org/).
 
 ## Contents
 
@@ -20,9 +20,9 @@
 
 ## Start here
 
-- [Build your first MYO card](https://yoto-community.github.io/myo/) - The six-step guide from audio to printed label.
-- [Browse all projects](https://yoto-community.github.io/projects/) - Filter by category, status, platform and language.
-- [Read the API documentation](https://yoto-community.github.io/api/) - The static JSON behind the portal.
+- [Build your first MYO card](https://www.yoto-community.fr.eu.org/myo/) - The six-step guide from audio to printed label.
+- [Browse all projects](https://www.yoto-community.fr.eu.org/projects/) - Filter by category, status, platform and language.
+- [Read the API documentation](https://www.yoto-community.fr.eu.org/api/) - The static JSON behind the portal.
 
 ## Official
 
@@ -55,7 +55,7 @@
 - [Selphyoto](https://github.com/m600x/Selphyoto) - Browser app that lays out and prints precisely sized Yoto card labels on a Canon Selphy CP1500 or CP1300.
 - [YoPix](https://github.com/trywait/yopix-public) - Convert any image into a 16x16 pixel-art icon for Yoto MYO cards. *(stale)*
 - [Yoto Icon Search](https://github.com/Schmavery/yoto-icon-search) - Chrome extension that adds a search box to the Yoto icon picker when building a Make Your Own card. *(stale)*
-- [Yoto Icons Catalogue](https://yoto-community.github.io/icons-catalogue/) - Search and download 16x16 Yoto icons from three catalogues, with favourites and a pixel editor.
+- [Yoto Icons Catalogue](https://www.yoto-community.fr.eu.org/icons-catalogue/) - Search and download 16x16 Yoto icons from three catalogues, with favourites and a pixel editor.
 - [YotoIcons](https://yotoicons.com/) - A community library of 16x16 pixel icons for Yoto cards.
 - [YotoLabels \(desktop\)](https://github.com/michel2323/yotolabels) - Native Windows app that prints ten Yoto card labels per Letter sheet on TownStix US-10 label paper.
 - [YotoLabels \(web\)](https://yotolabels.com/) - Free web tool to design and print Yoto card labels — upload an image, get a perfect PDF instantly.
@@ -67,7 +67,7 @@
 - [AudioYotoShelf](https://github.com/O-Mutt/AudioYotoShelf) - Self-hosted app that transfers Audiobookshelf books to Yoto MYO cards with generated chapter icons.
 - [yodex](https://github.com/jordan-wright/yodex) - Go CLI that writes and voices a short science podcast episode for children, with optional S3 publishing.
 - [Yoto Browser Player](https://github.com/afsenovilla/Yoto-Audio-Player-Browser-Extension) - Browser extension that plays and downloads the tracks, icons and cover art behind a Yoto card link.
-- [Yoto Podcast Catalogue](https://yoto-community.github.io/podcast-catalogue/) - Curated child-safe podcast feeds sorted by age and theme, ready for MYO cards.
+- [Yoto Podcast Catalogue](https://www.yoto-community.fr.eu.org/podcast-catalogue/) - Curated child-safe podcast feeds sorted by age and theme, ready for MYO cards.
 - [yoto-smart-stream](https://github.com/earchibald/yoto-smart-stream) - Self-hosted Python service that streams audio to Yoto devices and reacts to MQTT events.
 - [yoto-up](https://github.com/xkjq/yoto-up) - Python toolbox with CLI, TUI and GUI modes for organising Yoto playlists, icons, covers and audio.
 
@@ -113,7 +113,7 @@
 
 ## French resources
 
-The interface and descriptions are available in French on the [French portal](https://yoto-community.github.io/fr/). The podcast catalogue also has a [French section](https://yoto-community.github.io/podcast-catalogue/fr/).
+The interface and descriptions are available in French on the [French portal](https://www.yoto-community.fr.eu.org/fr/). The podcast catalogue also has a [French section](https://www.yoto-community.fr.eu.org/podcast-catalogue/fr/).
 
 ## Contributing
 

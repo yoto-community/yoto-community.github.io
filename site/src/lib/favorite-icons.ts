@@ -4,12 +4,12 @@
  * The toolkit stores only `id` + `title` for icons. The catalogue publishes one
  * small JSON file per icon (`icons/{id}.json`), so the MYO guide can show a
  * handful of thumbnails without downloading the multi-megabyte source shards.
- * Both sites live under `yoto-community.github.io`, so the lookup is same-origin.
+ * Both sites live under `www.yoto-community.fr.eu.org`, so the lookup is same-origin.
  */
 import type { ToolkitItem } from './toolkit';
 
 export const FAVORITE_ICON_LIMIT = 12;
-export const ICONS_CATALOGUE_BASE = 'https://yoto-community.github.io/icons-catalogue';
+export const ICONS_CATALOGUE_BASE = 'https://www.yoto-community.fr.eu.org/icons-catalogue';
 
 /** One icon lookup, as stored in the catalogue. */
 export interface FavoriteIconMeta {

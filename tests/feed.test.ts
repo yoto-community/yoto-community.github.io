@@ -11,7 +11,7 @@ const entry: ChangelogEntry = {
 };
 
 const options = {
-  siteUrl: 'https://yoto-community.github.io/',
+  siteUrl: 'https://www.yoto-community.fr.eu.org/',
   repoUrl: 'https://github.com/yoto-community/yoto-community.github.io/',
   title: 'Awesome Yoto — Changelog',
   description: 'New and updated projects.',
@@ -27,7 +27,7 @@ describe('entryUrl', () => {
 
   it('falls back to a changelog anchor for synthesized entries', () => {
     expect(entryUrl({ ...entry, id: 'added-2026-11-03' }, options)).toBe(
-      'https://yoto-community.github.io/changelog/#added-2026-11-03',
+      'https://www.yoto-community.fr.eu.org/changelog/#added-2026-11-03',
     );
   });
 });
@@ -54,7 +54,7 @@ describe('renderRss', () => {
     expect(rss).toContain('<rss version="2.0"');
     expect(rss).toContain('<title>Add &lt;Louis&gt; &amp; &quot;friends&quot;</title>');
     expect(rss).toContain(
-      '<atom:link href="https://yoto-community.github.io/feed.xml" rel="self" type="application/rss+xml" />',
+      '<atom:link href="https://www.yoto-community.fr.eu.org/feed.xml" rel="self" type="application/rss+xml" />',
     );
     expect(rss).toContain('<pubDate>Thu, 05 Nov 2026 10:00:00 GMT</pubDate>');
     expect(rss).not.toContain('<Louis>');
@@ -70,7 +70,7 @@ describe('renderJsonFeed', () => {
     };
 
     expect(feed.version).toBe('https://jsonfeed.org/version/1.1');
-    expect(feed.home_page_url).toBe('https://yoto-community.github.io');
+    expect(feed.home_page_url).toBe('https://www.yoto-community.fr.eu.org');
     expect(feed.items[0]).toMatchObject({
       title: 'Add <Louis> & "friends"',
       url: 'https://github.com/yoto-community/yoto-community.github.io/commit/abc1234',
