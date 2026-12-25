@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "projects": {
     "yoto-audiobookshelf-bridge": {
-      "stars": 19,
+      "stars": 21,
       "lastCommit": "2026-12-12",
       "archived": false,
       "licenseDetected": "MIT"
