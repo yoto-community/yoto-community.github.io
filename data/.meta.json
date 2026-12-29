@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "projects": {
     "yoto-audiobookshelf-bridge": {
       "stars": 23,
@@ -9,7 +9,7 @@
     },
     "audio-yoto-shelf": {
       "stars": 19,
-      "lastCommit": "2026-12-23",
+      "lastCommit": "2026-12-29",
       "archived": false,
       "licenseDetected": "MIT"
     },
@@ -20,7 +20,7 @@
       "licenseDetected": "MIT"
     },
     "custom-yoto-cards": {
-      "stars": 25,
+      "stars": 27,
       "lastCommit": "2026-10-05",
       "archived": false,
       "licenseDetected": "MIT"
@@ -31,7 +31,7 @@
       "archived": false
     },
     "louis": {
-      "stars": 73,
+      "stars": 74,
       "lastCommit": "2026-11-07",
       "archived": false,
       "licenseDetected": "MIT"
@@ -53,7 +53,7 @@
       "archived": false
     },
     "open-yoto": {
-      "stars": 34,
+      "stars": 35,
       "lastCommit": "2026-09-08",
       "archived": false
     },
@@ -115,7 +115,7 @@
     "yoto-ha": {
       "stars": 237,
       "lastCommit": "2026-12-06",
-      "archived": false,
+      "archived": true,
       "licenseDetected": "MIT"
     },
     "yoto-icon-search": {
@@ -124,7 +124,7 @@
       "archived": false
     },
     "yoto-json-extractor": {
-      "stars": 24,
+      "stars": 25,
       "lastCommit": "2026-11-10",
       "archived": false,
       "licenseDetected": "MIT"
@@ -147,7 +147,7 @@
       "licenseDetected": "MIT"
     },
     "yoto-playlist-creator": {
-      "stars": 10,
+      "stars": 11,
       "lastCommit": "2026-01-07",
       "archived": false
     },
@@ -235,7 +235,7 @@
       "licenseDetected": "MIT"
     },
     "yoto-book-maker": {
-      "stars": 23,
+      "stars": 24,
       "lastCommit": "2026-12-06",
       "archived": false,
       "licenseDetected": "MIT"
