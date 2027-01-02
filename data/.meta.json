@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "projects": {
     "yoto-audiobookshelf-bridge": {
       "stars": 23,
@@ -53,7 +53,7 @@
       "archived": false
     },
     "open-yoto": {
-      "stars": 35,
+      "stars": 37,
       "lastCommit": "2026-09-08",
       "archived": false
     },
@@ -64,7 +64,7 @@
     },
     "toto-backup": {
       "stars": 28,
-      "lastCommit": "2026-12-26",
+      "lastCommit": "2027-01-02",
       "archived": false,
       "licenseDetected": "MPL-2.0"
     },
